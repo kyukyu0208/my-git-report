@@ -1,1 +1,1 @@
-Main says: Red
+Main changed mind: Green
